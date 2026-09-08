@@ -7,13 +7,12 @@
 
 Summary:	Qt For Python
 Name:		pyside-setup
-Version:	6.11.0
+Version:	6.11.2
 Release:	1
 License:	LGPL v2.1+ / GPL v2
 Group:		Libraries/Python
 Source0:	https://github.com/pyside/pyside-setup/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	bce6fc7597f39a53fe9f2336d5402883
-Patch0:		git.patch
+# Source0-md5:	a16c4f6c57f690714e12c46b638f2639
 URL:		https://wiki.qt.io/Qt_for_Python
 BuildRequires:	Qt63D-devel
 BuildRequires:	Qt6Bluetooth-devel
@@ -136,7 +135,6 @@ Dokumentacja API modułu Pythona %{module}.
 
 %prep
 %setup -q
-%patch -P0 -p1
 
 # fix #!/usr/bin/env python -> #!/usr/bin/python:
 %{__sed} -E -i -e '1s,#!\s*/usr/bin/env\s+python(\s|$),#!%{__python3}\1,' \
