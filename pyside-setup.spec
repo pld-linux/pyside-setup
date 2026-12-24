@@ -8,7 +8,7 @@
 Summary:	Qt For Python
 Name:		pyside-setup
 Version:	6.11.2
-Release:	2
+Release:	3
 License:	LGPL v2.1+ / GPL v2
 Group:		Libraries/Python
 Source0:	https://github.com/pyside/pyside-setup/archive/v%{version}/%{name}-%{version}.tar.gz
@@ -91,7 +91,7 @@ Qt For Python.
 Summary:	Official Python module from the Qt for Python project
 Group:		Libraries/Python
 # /usr/lib64/python3.13/site-packages/PySide6/QtCore.abi3.so: undefined symbol: _ZN14QObjectPrivateC2E16QtPrivate_6_11_2, version Qt_6_PRIVATE_API
-%requires_eq_to	Qt5Core Qt5Core-devel
+%requires_eq_to	Qt6Core Qt6Core-devel
 
 %description -n python3-PySide6
 PySide6 is the official Python module from the Qt for Python project
